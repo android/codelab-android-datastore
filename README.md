@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The Preferences DataStore and Proto DataStore codelabs have been retired and this repository is archived read-only. For current guidance, see the [DataStore guide](https://developer.android.com/topic/libraries/architecture/datastore).
+
 # DataStore codelab
 
 Supporting code for [Preferences DataStore codelab](https://codelabs.developers.google.com/codelabs/android-preferences-datastore/#0) and [Proto DataStore codelab](https://codelabs.developers.google.com/codelabs/android-proto-datastore/#0).
